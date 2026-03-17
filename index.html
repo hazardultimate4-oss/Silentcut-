@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+    background-color: #0a0a0a;
+     color: #e0e0e0;
+    font-family: Georgia, serif;
+    margin: 0;
+     padding: 20px;
+      }
+
+      h1 {
+  color: #ffffff;
+  font-size: 2rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+      h2 {
+      color: #cccccc;
+      border-bottom: 1px solid #333;
+      padding-bottom: 8px;
+      }
+      .navbar {
+        background-color: #111111;
+       padding: 14px 20px;
+        border-bottom: 1px solid #333;
+        }
+
+        .navbar a {
+          color: #aaaaaa;
+  text-decoration: none;
+  margin-right: 20px;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.navbar a:hover {
+  color: #ffffff;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  padding: 12px;
+  text-align: left;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.85rem;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #222;
+  color: #cccccc;
+  font-size: 0.9rem;
+}
+
+tr:hover {
+  background-color: #151515;
+}
+.myform {
+  background-color: #111;
+  padding: 24px;
+  border: 1px solid #2a2a2a;
+}
+
+.myform label {
+  color: #aaaaaa;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.myform input,
+.myform select {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  border: 1px solid #333;
+  padding: 10px;
+  width: 100%;
+  font-size: 0.9rem;
+  margin-top: 4px;
+}
+
+.myform input:focus,
+.myform select:focus {
+  border-color: #666;
+  outline: none;
+}
+button {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  border: 1px solid #444;
+  padding: 10px 24px;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #333;
+  border-color: #888;
+}
+footer {
+  background-color: #0d0d0d;
+  color: #555555;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  border-top: 1px solid #222;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+}
+editor-card {
+  background-color: #111111;
+  border: 1px solid #2a2a2a;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.editor-card li {
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  list-style: none;
+}
+
+.editor-card p {
+  color: #999999;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  margin-top: 8px;
+}
+
+.editor-card:hover {
+  border-color: #555;
+}
+video-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.video-section video {
+  width: 100%;
+  background-color: #000;
+  border: 1px solid #222;
+}
+  </style>
+   <title>silentcut</title>
+ </head>
+  <body>
+    <h1>silentcut</h1>
+   
+    <nav class=navbar>
+      <a href="#home">home</a>
+      <a href="#editor">editors</a>
+      <a href="#hire">search</a>
+      <a href="#project"=>project</a>
+      <a href="#login">login</a>
+      <a href="#login">sign up</a>
+    </nav> 
+    <hr>
+    <h2 id="home">
+      Where Video Editors Work in Silence
+      </h2>
+      <p>SilentCut connects video editors, filmmakers and content creators in one place to collaborate, learn and hire professional editors.</p>
+      <button>Find an Editor</button>
+      <hr />
+      <table border="1">
+        <tr>
+          <td>Features</td>
+          <td>Description</td>
+        </tr>
+        <tr>
+          <td>Editor Marketplace</td>
+          <td>
+            Browse and hire professional video editors for films, YouTube videos, ads and social media content.
+          </td>
+        </tr>
+        <tr>
+          <td>
+            Learn From Editors
+          </td>
+          <td>Editors can share workflows, techniques and creative ideas to help others improve their editing skills.</td>
+        </tr>
+        <tr>
+          <td>
+            Collaborate on Projects
+          </td>
+          <td>
+            Filmmakers and content creators can collaborate with editors from around the world.
+          </td>
+        </tr>
+      </table>
+      <hr />
+      <h2 id="hire">
+        Search for an editor 
+      </h2>
+      <form>
+        <label>project title</label><br />
+        <input type="text" placeholder="enter your project title"/><br><br />
+        <label>Category</label><br>
+        <select>
+          <option>Select Category</option>
+          <option>YouTube Editing</option>
+          <option>Film Editing</option>
+          <option>Commercial Editing</option>
+        </select><br><br>
+        <label>budget</label>
+        <input type="number"placeholder="enter your budget" /><br>
+        <label>Deadline</label><br>
+        <input type="date"><br><br>
+        <label>Location</label><br>
+        <input type="text" placeholder="Enter your location"><br><br>
+        <button type="submit">search</button>
+        </form>
+        <hr />
+        <h2 id="editor">Available editors</h2>
+        <div class="editor-card">
+        <ul>
+        <li>Alex carter</li>
+        </ul>
+        <p>Alex Carter is a professional film editor with more than 5 years of experience. He specializes in cinematic storytelling, short films, and documentaries. Alex focuses on creating emotional and engaging edits that bring stories to life.</p>
+        </div>
+        <div class="editor-card">
+        <ul>
+        <li>Maria Lopez</li>
+        </ul>
+        <p>Maria Lopez is a YouTube video editor with 3 years of experience editing content for creators and influencers. She focuses on fast-paced editing, captions, and social media engagement to help videos perform better online.</p>
+        </div>
+        <div class="editor-card">
+          <ul>
+         <li>David Kim</li>
+          </ul>
+        <p>David Kim is a commercial video editor with over seven years of experience. He works mainly with brands and businesses to create advertisements, promotional videos, and marketing content. His editing style focuses on clarity, strong visuals, and professional presentation.</p> 
+        </div>
+        <hr />
+        <details>
+    <summary>Learn More</summary>
+
+    <p>
+      SilentCut is a platform designed to connect video editors, filmmakers, and content creators.
+      Editors can collaborate, learn new techniques, and showcase their work while creators can
+      find and hire talented editors for their projects.
+      </p>
+
+        </details>
+        <h2 id="project">Some of Our Projects</h2>
+        <div class="video-section">
+        <video src="motion.mp4" height="200" width="200" controls></video>
+        <video src="project.mp4" height="200" width="200" controls></video>
+        <video src="yuo.mp4" height="200" width="200" controls></video>
+         <img src="logo.png" alt="logo" width="200"/>
+         <audio src="yuo.mp4" controls></audio>
+         </div>
+        <hr />
+        <h2 id="login">Create an Account</h2>
+        <form class=myform>
+          <label>Name</label><br>
+          <input type="text" placeholder="Enter your name"><br><br> 
+          <label>Email</label><br>
+              <input type="email" placeholder="Enter your email"><br><br>
+          <label>Password</label><br>
+           <input type="password" placeholder="Enter your password"><br><br>
+            <button type="submit">SignUp/login</button>
+          </form>
+          <hr />
+          <footer>
+            <p>© 2026 SilentCut. Built for editors and creators.</p>
+          </footerl >
+  </body>
+  </html>
